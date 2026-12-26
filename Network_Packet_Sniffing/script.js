@@ -9,7 +9,7 @@ const state = {
         other: 0
     },
     prevCounts: {
-        tcp: 0,
+        tcp: 0, 
         udp: 0,
         icmp: 0,
         encrypted: 0,
